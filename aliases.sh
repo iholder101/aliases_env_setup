@@ -292,6 +292,9 @@ command -v happy >/dev/null && alias claude='happy'
 alias hpy-list="$HOME/.env/aliases_env_setup/bin/hpy.py list"
 alias hpy-takeover="$HOME/.env/aliases_env_setup/bin/hpy.py takeover"
 
+# List the private backlog (iholder101/backlog), grouped by repo and priority
+alias bls="$HOME/.claude/bin/backlog ls"
+
 # Block lid-close/idle suspend while away (e.g. for remote access); Ctrl-C to release
 alias keep-monitor-on='systemd-inhibit --what=handle-lid-switch:sleep:idle --mode=block --who=remote --why="remote access" sleep infinity'
 
